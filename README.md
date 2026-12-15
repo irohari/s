@@ -1,5 +1,6 @@
-last update: 8/21/26
+last update: 12/15/26
 
+[![eles](https://github.com/irohari/s/blob/main/files/non-dt/eles/eles.png?raw=true)](https://github.com/irohari/s/raw/refs/heads/main/files/non-dt/eles/eles.osk)
 [![aristia](https://github.com/irohari/s/blob/main/files/non-dt/aristia/aristia.png?raw=true)](https://github.com/irohari/s/raw/refs/heads/main/files/non-dt/aristia/aristia.osk)
 [![LARP](https://github.com/irohari/s/blob/main/files/non-dt/katagiri/katagiri2.png?raw=true)](https://github.com/irohari/s/raw/refs/heads/main/files/non-dt/katagiri/katagiri2.osk)
 [![katagiri](https://github.com/irohari/s/blob/main/files/non-dt/katagiri/katagiri.png?raw=true)](https://github.com/irohari/s/raw/refs/heads/main/files/non-dt/katagiri/katagiri.osk)
